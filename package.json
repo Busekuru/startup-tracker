@@ -1,0 +1,20 @@
+{
+  "name": "startup-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"wait-on http://localhost:5173 && electron .\"",
+    "build": "npm run build --prefix client",
+    "start": "npm run build --prefix client && electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^39.0.0",
+    "wait-on": "^9.0.1"
+  }
+}
